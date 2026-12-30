@@ -20,7 +20,7 @@ Concepts Used:
 // 🔸 Approach 3: Recursion
 int sumRecursive(int n) {
     // Base case: stop when n reaches 0
-    if (n == 0)
+    if (n <= 0)
         return 0;
 
     // Recursive case: n + sum of previous numbers
@@ -43,7 +43,10 @@ int main() {
 
     // Input from user
     printf("Enter a positive integer: ");
-    scanf("%d", &n);
+    if (scanf("%d", &n) != 1 || n < 0) {
+        printf("Invalid input! Please enter a positive integer.\n");
+        return 1;
+    }
 
     // 🔹 Approach 1: While loop
     int sumWhile = 0;

@@ -47,6 +47,11 @@ int main() {
     scanf("%d", &n);
 
     // Edge case handling
+    if (n > 20) {
+        printf("Number is too large! Use 20 or less.\n");
+        return 1;
+    }
+
     if (n < 0) {
         printf("Factorial is not defined for negative numbers.\n");
         return 1;

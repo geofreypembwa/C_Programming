@@ -115,7 +115,10 @@ int main() {
     int choice, n;
 
     printf("Enter number of rows: ");
-    scanf("%d", &n);
+    if (scanf("%d", &n) != 1 || n < 1) {
+        printf("Invalid input! Please enter a positive number of rows.\n");
+        return 1;
+    }
 
     do {
         printf("\n===== Pattern Menu =====\n");
@@ -130,7 +133,10 @@ int main() {
         printf("0. Exit\n");
 
         printf("Enter your choice: ");
-        scanf("%d", &choice);
+        if (scanf("%d", &choice) != 1) {
+            printf("\nInvalid input! Exiting...\n");
+            break;
+        }
 
         printf("\n");
 
