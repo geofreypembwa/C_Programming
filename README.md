@@ -32,3 +32,13 @@ All files compile with GCC 16 without warnings.
 
 - Programs check their input. Bad input prints a message instead of crashing.
 - Factorial programs accept numbers up to 20 only (`20!` is the largest factorial that fits in 64 bits).
+
+## Tests
+
+Run all programs with sample input and check their output:
+
+```bash
+./run_tests.sh
+```
+
+The script needs only `bash` and `gcc`. It compiles every `.c` file with `-Wall -Wextra -std=c11` (`-lm` only for the quadratic roots program) and prints one PASS or FAIL line per program. It exits with a non-zero status if any test fails.
